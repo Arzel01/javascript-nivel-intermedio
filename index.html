@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Taller práctico de JavaScript</title>
+    <meta name="author" content="José Adrián">
+    <meta http-equiv="refresh" content="200">
+
+</head>
+<body>
+    <h1>Taller práctico de JavaScript</h1>
+
+    <!-- Sección 1: Calculadora interactiva -->
+
+    <h2>Calculadora Interactiva</h2>
+
+    <label for="num1">Número 1:</label>
+    <input type="number" id="num1" placeholder="Ingrese el primer número">
+    <br><br>
+
+    <label for="num2">Número 2:</label>
+    <input type="number" id="num2" placeholder="Ingrese el segundo número">
+    <br><br>
+
+    <button id="btnSum">Sumar</button>
+    <button id="btnRes">Restar</button>
+    <button id="btnMul">Multiplicar</button>
+    <button id="btnDiv">Dividir</button>
+    <br>
+
+    <p id="result">Resultado: </p>
+    <p id="error"></p>
+
+    <!-- Sección 2: Formulario de registro -->
+
+    <h2>Formulario de registro</h2>
+
+    <form id="registro">
+        <label for="nombre">Nombre:</label>
+        <input type="text" id="nombre" required>
+        <br><br>
+
+        <label for="email">Correo electrónico:</label>
+        <input type="email" id="email" required>
+        <br><br>
+
+        <label for="password">Contraseña:</label>
+        <input type="password" id="password" required>
+        <br><br>
+
+        <label for="fechaNacimiento">Fecha de nacimiento</label>
+        <input type="date" id="fechaNacimiento" name="fechaNacimiento" required>
+
+        <br><br>
+        <button id="btnRegistro" type="button">Registrarse</button>
+
+    </form>
+    <br>
+    <p id="registroMsg"></p>
+
+    <!-- Sección 3: Fechas -->
+    <label for="fecha1">Fecha 1:</label>
+    <input type="date" id="fecha1">
+    <br><br>
+
+    <label for="fecha2">Fecha 2:</label>
+    <input type="date" id="fecha2">
+    <br><br>
+
+    <button id="btnDiferencia">Diferencia entre fechas (días): </button>
+    <p id="resultadoFecha"></p>
+    <p id="errorFecha"></p>
+</body>
+
+<footer>
+    <script src="assets/Js/script.js"></script>
+    <p>© 2025 José Adrián - Todos los derechos reservados.</p>
+
+</footer>
